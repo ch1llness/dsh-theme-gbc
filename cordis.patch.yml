@@ -1,0 +1,5 @@
+# Girls Band Cry (TOGENASHI TOGEARI) theme plugin bundle patch:
+# mounts the dsh-theme-gbc entry into the active web/desktop Cordis roster.
+- insert:
+    - id: ui-theme-gbc
+      name: 'dsh-theme-gbc'

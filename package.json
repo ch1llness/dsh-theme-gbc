@@ -1,0 +1,88 @@
+{
+  "name": "dsh-theme-gbc",
+  "version": "0.5.0",
+  "description": "Girls Band Cry (TOGENASHI TOGEARI) live-video animated theme plugin for DeepSeek Harness — 1080p 60fps startup splash animation, Band + 5 member performance video loops, light/dark palettes, frosted glass UI, Five-Member Chord syntax highlighting, and custom MP4/WebM import.",
+  "type": "module",
+  "main": "lib/host/index.js",
+  "icon": "lib/gbc-mark.svg",
+  "engines": {
+    "dsh": ">=0.2.2"
+  },
+  "exports": {
+    ".": "./lib/host/index.js",
+    "./client": "./lib/client.js",
+    "./assets/*": "./lib/assets/*",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "engines": {
+      "dsh": ">=0.2.2"
+    },
+    "meta": {
+      "title": {
+        "zh": "GBC 哭泣少女乐队动态主题",
+        "en": "Girls Band Cry Live Theme"
+      },
+      "description": {
+        "zh": "TOGENASHI TOGEARI 合体与 5 位成员 1080p60 演出动态壁纸、开机动画、五色和弦高亮与浅/深双色主题。",
+        "en": "TOGENASHI TOGEARI Band + 5 members 1080p60 live video wallpapers, startup splash, and Five-Member Chord syntax highlighting."
+      }
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/theme.test.mjs",
+    "verify": "npm run typecheck && npm run build && npm test",
+    "prepare": "npm run build",
+    "prepack": "npm run verify",
+    "prepublishOnly": "npm run verify"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "cordis",
+    "theme",
+    "wallpaper",
+    "girls-band-cry",
+    "gbc",
+    "togenashi-togeari"
+  ],
+  "author": "ch1llness",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ch1llness/dsh-theme-gbc.git"
+  },
+  "homepage": "https://github.com/ch1llness/dsh-theme-gbc#readme",
+  "bugs": {
+    "url": "https://github.com/ch1llness/dsh-theme-gbc/issues"
+  },
+  "peerDependencies": {
+    "react": ">=18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "esbuild": "^0.25.4",
+    "typescript": "^5.8.3"
+  }
+}

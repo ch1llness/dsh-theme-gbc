@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="gbc-pick-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#13151B"/>
+      <stop offset="100%" stop-color="#1E2536"/>
+    </linearGradient>
+    <linearGradient id="gbc-chord" x1="12" y1="14" x2="52" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5394A"/>
+      <stop offset="25%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#22C57E"/>
+      <stop offset="75%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#EAB308"/>
+    </linearGradient>
+  </defs>
+  <!-- Stylized sharp guitar pick silhouette -->
+  <path d="M32 6C45.5 6 55 13 55 24.5C55 38.5 41.2 52.8 33.9 58.1C32.8 58.9 31.2 58.9 30.1 58.1C22.8 52.8 9 38.5 9 24.5C9 13 18.5 6 32 6Z" fill="url(#gbc-pick-bg)" stroke="url(#gbc-chord)" stroke-width="2.5"/>
+  <!-- Five-member chord equalizer bars -->
+  <rect x="19" y="25" width="3.6" height="14" rx="1.8" fill="#E5394A"/>
+  <rect x="24.6" y="19" width="3.6" height="22" rx="1.8" fill="#3B82F6"/>
+  <rect x="30.2" y="15" width="3.6" height="28" rx="1.8" fill="#22C57E"/>
+  <rect x="35.8" y="21" width="3.6" height="19" rx="1.8" fill="#EC4899"/>
+  <rect x="41.4" y="26" width="3.6" height="12" rx="1.8" fill="#EAB308"/>
+  <!-- Thorn spark slash -->
+  <path d="M16 42L48 20" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
